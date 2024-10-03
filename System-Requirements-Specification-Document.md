@@ -26,7 +26,7 @@ The objectives of the update include:
     streamlining enhances as a result.
  3. Enhanced testing: with the deployment of the web app into a UAT environment, the risk of crashing and bugs is reduced significantly 
     thereby allowing for quality assurance and smooth deployment during release.
-<! --This section should also summarize the decision to develop software of a particular type. 
+<!-- This section should also summarize the decision to develop software of a particular type. 
 For some software types, certain sections are not applicable
  -->
 The decision to develop and upgrade the IE Bank Corp web app is rooted in the need for additional functionalities, reliability of deployment, and support in future scaling. 
