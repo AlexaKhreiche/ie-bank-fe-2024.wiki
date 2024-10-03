@@ -1,5 +1,6 @@
 ## Introduction
 
+The IE Bank Corp is a web application designed for bank account management within the IE Institute. The website intends to offer customers including the IE students and staff capabilities to create bank accounts to manage and organize their funds.
 <!-- TODO: Provide a Product Description.
 
 - Describe why the software (or upgrade) is being developed,  
