@@ -1,17 +1,35 @@
 ## Introduction
 
-<!-- product description:-->
+<!-- product description:
+-->
 The IE Bank Corp is a web application designed for bank account management within the IE Institute. The website intends to offer customers including the IE students and staff capabilities to create bank accounts to manage and organize their funds.
-<!-- Why the software (or upgrade) is being developed: -->
+<!-- Why the software (or upgrade) is being developed:
+ -->
 The current IE Bank Corp web application requires an update to implement additional features and functionalities as requested by the business analyst for enhanced customer experience. Additionally, the IT director has requested an examination of the web application's technical debt, including an emphasis on testing the web application post-update. This includes deploying the software into a User Testing Environment (UAT). 
-
-
-- List the most important features and capabilities,  
-- What is the software project intended to accomplish (objectives) 
-
-This section should also summarize the decision to develop software of a particular type. 
+<!-- List the most important features and capabilities:
+-->
+The key features and capabilities required by the updated web application include: 
+ 1. The development of a homepage for the web application when users access the root URL of the website serving as the entry point for users 
+    to access and navigate their bank accounts.
+ 2. A new input field, ‘Country, was added at the time of user account creation.
+ 3. Unit and functional testing for the backend API code.
+ 4. Deployment of GitHub flows as a branch-based workflow strategy. 
+ 5. Use of Azure Insights to enable monitoring of the application 
+ 6. Deployment of the Acceptance Testing (UAT) environment to test the application before its release to production.
+<! --What is the software project intended to accomplish (objectives)
+-->
+The objectives of the update include: 
+ 1. Enhanced user experience: by facilitating new functionalities including implementing a homepage, the website will be easier to navigate 
+    thereby enhancing user experience. Additionally, by adding a country field to the web application, users will be able to receive a more 
+    personalized experience according to their region.
+ 2. Enhanced system quality: by assessing the technical debt of the IE Bank Corp web app and implementing GitHub flow, collaboration and 
+    streamlining enhances as a result.
+ 3. Enhanced testing: with the deployment of the web app into a UAT environment, the risk of crashing and bugs is reduced significantly 
+    thereby allowing for quality assurance and smooth deployment during release.
+<! --This section should also summarize the decision to develop software of a particular type. 
 For some software types, certain sections are not applicable
  -->
+The decision to develop and upgrade the IE Bank Corp web app is rooted in the need for additional functionalities, reliability of deployment, and support in future scaling. 
 
 
 ## Assumptions and Constrains
