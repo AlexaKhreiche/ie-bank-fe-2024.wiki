@@ -2,9 +2,10 @@
 
 <!-- product description:-->
 The IE Bank Corp is a web application designed for bank account management within the IE Institute. The website intends to offer customers including the IE students and staff capabilities to create bank accounts to manage and organize their funds.
-<!-- TODO: Provide a Product Description.
+<!-- Why the software (or upgrade) is being developed: -->
+The current IE Bank Corp web application requires an update to implement additional features and functionalities as requested by the business analyst for enhanced customer experience. Additionally, the IT director has requested an examination of the web application's technical debt, including an emphasis on testing the web application post-update. This includes deploying the software into a User Testing Environment (UAT). 
 
-- Describe why the software (or upgrade) is being developed,  
+
 - List the most important features and capabilities,  
 - What is the software project intended to accomplish (objectives) 
 
