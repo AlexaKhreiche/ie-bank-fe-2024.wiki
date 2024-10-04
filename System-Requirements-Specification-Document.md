@@ -51,7 +51,7 @@ Assumptions include:
  -->
 The development of the upgraded bank account management system is based on the following assumptions:
 
-1. Availability of a Hardware/Software Platform:
+1. **Availability of a Hardware/Software Platform:**
 - It is assumed that the necessary hardware infrastructures will be available for use the whole time until the project is completed, such as the hardware tools needed for deploying the web app onto a User Acceptance Testing (UAT). 
 - It is also assumed that the software platform, such as the servers for the web app, the database, and any additional software tools needed will be available and compatible with the features being updated. 
 
