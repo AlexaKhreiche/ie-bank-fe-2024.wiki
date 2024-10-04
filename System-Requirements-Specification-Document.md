@@ -90,6 +90,27 @@ the software such as:
 - Potential Risks 
 - Policy and Regulation
  -->
+The constraints which may hinder the development the necessary updates which are outside the control of the project and potentially may limit the design alternatives include:
+ 
+Standards Imposed on the Solution:
+Hardware and Software Standards: The web application and updates made must be compatible with the given hardware and software standards being used in the project. Meaning, the web application must be able to work using the provided software and hardware equipment (the servers, the used operating system, and database), limiting the flexibility of developers. 
+
+Schedule:
+The project must be completed by the expected deadline and a strict schedule must be followed in the possibility that unexpected problems arise to avoid delays in project deployment. This constraint may lead to pressure on members working on the project. 
+
+Budget: 
+The allocated budget may not be extended, all developments are requirements for the update must be limited to the allocated finances. Costs must be split to ensure all departments are allocated a fair portion of the budget and may not exceed the allowed spending. This constraint limits flexibility and imposes the search for cheaper alternatives. 
+
+Preferred Software Programming Language(s): 
+The update must be developed using the existing technology stack used. This includes programming languages such as Java for the backend, HTML,CSS, and JavaScript for the frontend, and SQL for the database. The use of other programming languages or frameworks is not permitted unless approved by the IT director, limiting the flexibility in choosing potentially more suitable technologies.
+Required Development Tools:
+The developers must utilize the development tools provided and the environments already in place such as Azure, GitHub, Git, and VsCode. The use of unrecognized tools must be avoided to ensure compatibility and collaboration amongst team members.
+Handling of Security Requirements:
+The system must comply with the security policies and restrictions. The system must enforce strict measures to ensure proper handling of user information and data integrity. This constraints adds additional pressure on the developers to ensure the proper measures are taken. 
+Potential Risks:
+Potential risks must be explored by members of the team to ensure proper caution taken to avoid such occurrences, thereby requiring more work by the team. 
+Policies and regulations:
+Both the team members and the system must align with a set of policies and regulations. Breaches of the policies and regulations must contain consequences and will not be tolerated. 
 
 ## General System Description
 
