@@ -98,10 +98,10 @@ Hardware and Software Standards: The web application and updates made must be co
 **2. Schedule:**
 The project must be completed by the expected deadline and a strict schedule must be followed in the possibility that unexpected problems arise to avoid delays in project deployment. This constraint may lead to pressure on members working on the project. 
 
-**3. Budget: 
+**3. Budget:**
 The allocated budget may not be extended, all developments are requirements for the update must be limited to the allocated finances. Costs must be split to ensure all departments are allocated a fair portion of the budget and may not exceed the allowed spending. This constraint limits flexibility and imposes the search for cheaper alternatives. 
 
-**4. Preferred Software Programming Language(s): **
+**4. Preferred Software Programming Language(s):**
 The update must be developed using the existing technology stack. This includes programming languages such as Java for the backend, HTML,CSS, and JavaScript for the front end, and SQL for the database. The use of other programming languages or frameworks is not permitted unless approved by the IT director, limiting the flexibility in choosing potentially more suitable technologies.
 
 **5. Required Development Tools:**
