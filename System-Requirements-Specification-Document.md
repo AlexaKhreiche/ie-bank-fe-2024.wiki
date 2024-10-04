@@ -49,6 +49,27 @@ Assumptions include:
 - Availability of personnel 
 - Availability of specific equipment
  -->
+The development of the upgraded bank account management system is based on the following assumptions:
+Availability of a Hardware/Software Platform:
+It is assumed that the necessary hardware infrastructures will be available for use the whole time until the project is completed, such as the hardware tools needed for deploying the web app onto a User Acceptance Testing (UAT). 
+It is also assumed that the software platform, such as the servers for the web app, the database, and any additional software tools needed will be available and compatible with the features being updated. 
+
+Developments in Technology:
+It is assumed that there will be no major changes in the technologies used during the deployment of the updates and that if major changes were to arise, the web app will be able to handle possible developments in technology, avoiding unexpected crashes. 
+
+Availability of Personnel:
+It is assumed that the availability of personnel including the IT Director, Data Analyst, developers, and other members of the project team will be available and active for the entirety of the project up until its completion. 
+
+Availability of Specific Equipment:
+It is assumed that all necessary equipment, including servers, networking equipment, and testing environments will be available for use for the entirety of the project until completion.
+Browser Compatibility:
+It is assumed that the web application will be compatible with most web browsers and devices and no significant compatibility issues will arise specially on the user’s end. 
+Effective Communication Between Departments:
+It is assumed that there will be constant collaboration between the IT department, business analysts, and other members working on the project. Poor communication between departments could lead to unexpected conflicts and a potential delay in implementing the requirements.
+
+Project Deadline & Completion of Update:
+It is assumed that the update will be completed by the expected deadline and that no time extension will be required due to unexpected delays. 
+
 
 ### Constraints
 
