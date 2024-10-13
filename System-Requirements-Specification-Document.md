@@ -16,7 +16,7 @@ The key features and capabilities required by the updated web application includ
  4. Deployment of GitHub flows as a branch-based workflow strategy. 
  5. Use of Azure Insights to enable monitoring of the application 
  6. Deployment of the Acceptance Testing (UAT) environment to test the application before its release to production.
- 7. branch protection rules configuration.
+ 7. Branch Protection Rules configuration.
 <!-- What is the software project intended to accomplish (objectives)
 -->
 The objectives of the update include: 
@@ -90,16 +90,52 @@ the software such as:
 - Potential Risks 
 - Policy and Regulation
  -->
-The constraints which may hinder the development the necessary updates which are outside the control of the project and potentially may limit the design alternatives include:
+The constraints that may hinder the development of the necessary updates, are outside the control of the project, and potentially may limit the design alternatives include:
  
-**1. Standards Imposed on the Solution:**
-Hardware and Software Standards: The web application and updates made must be compatible with the given hardware and software standards being used in the project. Meaning, the web application must be able to work using the provided software and hardware equipment (the servers, the used operating system, and database), limiting the flexibility of developers. 
+**1. Standards (including hardware and software) Imposed on the Solution:**
+The web application must be compatible with the following software and hardware standards:
+- Operating System: Linux-based servers running Ubuntu 22.04 LTS.
+- Database: PostgreSQL Flexible Server on Azure, configured with 1 vCore, 2 GiB memory, and 640 max IOPS.
+- Application Hosting: Azure App Service Plan (Basic B1 tier). 
 
 **2. Schedule:**
-The project must be completed by the expected deadline and a strict schedule must be followed in the possibility that unexpected problems arise to avoid delays in project deployment. This constraint may lead to pressure on members working on the project. 
+The project follows the following timeline:
+1. Analysis: September 4-10, 2024.
+2. Design: September 11-15, 2024.
+3. Development: September 15-25, 2024
+4. Testing: September 26-30, 2024
+5. Deployment: October 1-13, 2024
+6. Maintenance: as long as the project lives. 
 
 **3. Budget:**
-The allocated budget may not be extended, all developments are requirements for the update must be limited to the allocated finances. Costs must be split to ensure all departments are allocated a fair portion of the budget and may not exceed the allowed spending. This constraint limits flexibility and imposes the search for cheaper alternatives. 
+The total allocated budget for this project is $5,454.34 which will be distributed accordingly: 
+- All prices are set on the assumption that the project will be completed within the allocated 1-month timeframe.
+
+1. Azure Services: 
+- Azure PostgreSQL Flexible Server  Burstable B1ms instance (1 vCore, 2 GiB memory):
+    - Development Environment: $12.41/month
+    - UAT Environment: $12.41/month
+    - Total PostgreSQL (2GB) Cost: $24.82 
+- Azure App Service Plan (B1 - 1 Core, 1.75 GB RAM, 10GB storage)
+    - Development Environment: $54.75/month
+    - UAT Environment: $54.75/month
+    - Total App Service Plan Cost: $109.5
+- Azure Insights(Auxiliary Logs)
+   - Assuming 100 GB of log data /month
+    - Development Environment: 100 GB x $0.10/GB = $10 per month
+    - UAT Environment: 100 GB x $0.10/GB = $10 per month
+    - Total Application Insights Cost: $20 
+- Total Azure Services Cost: $154.34
+
+2. Salaries:
+    - Backend Developer: $50/hour, 50 hours
+       - Total: $2,500
+    - Frontend Developer: $45/hour, 40 hours
+       - Total: $1,800
+    - QA Engineer: $40/hour, 25 hours
+       - Total: $1,000
+    - Total Salaries: $5,300
+- Total Project Estimated Cost: $5,454.34
 
 **4. Preferred Software Programming Language(s):**
 The update must be developed using the existing technology stack. This includes programming languages such as Java for the backend, HTML,CSS, and JavaScript for the front end, and SQL for the database. The use of other programming languages or frameworks is not permitted unless approved by the IT director, limiting the flexibility in choosing potentially more suitable technologies.
