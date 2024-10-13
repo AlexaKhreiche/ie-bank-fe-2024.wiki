@@ -259,6 +259,33 @@ The release strategy is designed to ensure a smooth deployment of the code and i
 **- Stage 5 (final stage): release to production:**
 - Once all 4 stages have been completed, the code will be ready to be released to the production environment, where it will be open and available for use. 
 
+Elements needed for each stage:
+**- stage 1:**
+- GitHub Flow branching model: A separate branch is created for new changes/features to be committed to.
+- Node.js and Vue.js: for frontend development running locally on the app.
+- Flask and SQLite: for backend and local database usage.
+- Local Testing Tools: PyTest for the backend.
+
+**- stage 2:**
+- Github Secrets and environment variables.
+- GitHub Actions: allows to automatically trigger deployments to the cloud environment after successfully committing to the development branch.
+- Azure App Service (Cloud Development): where the frontend is hosted (Vue.js) and backend (Flask) applications in a cloud environment.
+- Azure PostgreSQL: used for testing with a cloud-based database rather than SQLite used locally.
+- Monitoring Tools: Application Insights to track performance and errors during testing.
+
+**- stage 3:**
+GitHub: a pull request is created to merge the changes from the development branch to the main branch.
+Code Review Process: the code is reviewed to ensure there are no issues before deploying to UAT.
+GitHub Actions: automatically deploys the code to the UAT environment once the pull request is approved. 
+Azure App Service (UAT): hosts the UAT environment for testing with stakeholders.
+Azure PostgreSQL (UAT): the UAT database.
+
+**- Stage 4:**
+Stakeholders and Business Analysts: they will perform user acceptance testing to make sure that all the features meet business requirements and provide feedback/request changes if necessary.
+
+**- stage 5:**
+- Not in the scope of the required update for October 13, but it is assumed to follow the same strategy used in this project such that GitHub - Actions will be used to trigger the final deployment to the production environment after all validations and tests are done and passed.
+
 ## Functional requirements
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
