@@ -238,6 +238,27 @@ Describe the purpose of each environments and the components they are made of.
 
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
 -->
+The release strategy is designed to ensure a smooth deployment of the code and infrastructure onto the 3 environments: local development, cloud development, and UAT environment. GitHub Actions are used for Continuous Integration/Continuous Deployment (CI/CD) and the GitHub Flow branching model is used to manage changes and releases. 
+
+**- Stage 1: Development:**
+  - The new features and required changes will be integrated/developed in a branch separate from the main and every time new changes are made locally, they are committed and pushed to the branch in GitHub. 
+  - Code is then merged into the development branch when the feature developments are complete and the tests are passed.
+
+**- Stage 2: Deploy/testing in the cloud environment:**
+- Once the code is committed to the branch, it will automatically be deployed to the cloud environment using Actions on GitHub.
+- In this stage, any issues identified are fixed and resolved before moving on to deploying on to the UAT environment. 
+
+** - Stage 3: Deploying to UAT:**
+- Once the code has been tested, a pull request is created to merge the changes from the development branch into the main branch. 
+- When the pull request is approved, the development branch will be merged to the main branch which then  GitHub Actions will trigger its deployment to the UAT environment.
+
+** - Stage 4: Validation Stage:**
+- Everything will get reviewed by end users, stakeholders, and especially the business analyst to make sure that all the requirements are met before deploying to production. 
+- If any issues or necessary changes are identified, they will be fixed and, merged into the main branch. 
+
+**Stage 5 (final stage): release to production:**
+- Once all 4 stages have been completed, the code will be ready to be released to the production environment, where it will be open and available for use. 
+
 ## Functional requirements
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
