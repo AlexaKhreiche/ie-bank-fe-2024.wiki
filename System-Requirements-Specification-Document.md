@@ -135,13 +135,32 @@ The total allocated budget for this project is $5,454.34 which will be distribut
     - QA Engineer: $40/hour, 25 hours
        - Total: $1,000
     - Total Salaries: $5,300
-- Total Project Estimated Cost: $5,454.34
+- **Total Project Estimated Cost: $5,454.34**
 
 **4. Preferred Software Programming Language(s):**
-The update must be developed using the existing technology stack. This includes programming languages such as Java for the backend, HTML,CSS, and JavaScript for the front end, and SQL for the database. The use of other programming languages or frameworks is not permitted unless approved by the IT director, limiting the flexibility in choosing potentially more suitable technologies.
+- The following technologies/languages are needed for the development of the project:
+   - Backend: Python, using Flask as the web framework.
+   - Frontend: HTML+CSS, JavaScript, Vue (Vue.js framework).
+   - Database: SQL (PostgreSQL in production, SQLite for local and testing environments)
 
 **5. Required Development Tools:**
-The developers must utilize the development tools provided and the environments already in place such as Azure, GitHub, Git, and VsCode. The use of unrecognized tools must be avoided to ensure compatibility and collaboration among team members.
+- Version Control: Git (GitHub).
+- Frontend Development: Visual Studio Code with support for Vue.js, HTML, CSS, and JavaScript.
+- Backend Development:
+   - Python 3.11.5 with Flask, Flask-SQLAlchemy, and associated libraries.
+   - PostgreSQL (for production) and SQLite (for local).
+- Package Management:
+   - Node.js (for managing frontend dependencies and running Vue.js applications).
+   - npm (Node.js package manager).
+- CI/CD and Deployment:
+   - GitHub Actions for Continuous Integration/Continuous Delivery (CI/CD).
+- Cloud Infrastructure:
+   - Azure App Service for hosting.
+   - Azure PostgreSQL Flexible Server for the database.
+   - Azure Application Insights for monitoring.
+- Development Environment:
+   - Visual Studio Code as the IDE for both backend and frontend development.
+   - Python Virtual Environments on the backend.
 
 **6. Handling of Security Requirements:**
 The system must comply with the security policies and restrictions. The system must enforce strict measures to ensure proper handling of user information and data integrity. This constraints adds additional pressure on the developers to ensure the proper measures are taken. 
