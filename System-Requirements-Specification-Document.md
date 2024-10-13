@@ -171,7 +171,9 @@ The total allocated budget for this project is $5,454.34 which will be distribut
 6. Deployment Issues: A common potential risk includes multiple setbacks when attempting to deploy the environment into different environments - project members must be prepared to deal with such setbacks and ensure enough time is allocated to deal with them
 
 **7. Policies and regulations:**
-Both the team members and the system must align with a set of policies and regulations. Breaches of the policies and regulations must contain consequences and will not be tolerated. 
+- GitHub Flow: All development must follow the GitHub Flow branch-based workflow strategy. This includes working on feature branches, creating pull requests for review, and merging into the main branch only after the code has been reviewed and tested.
+- Code Reviews: based on the branch protection rules configured, all code changes require approvals. Changed code must be reviewed and approved before merging, this is to ensure everyone is on the same page and up to date as well as to ensure extra caution to changes being made. The change will undergo peer review before being merged into the main branch to ensure code quality and prevent bugs.
+
 
 ## General System Description
 
