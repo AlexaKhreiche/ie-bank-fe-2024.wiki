@@ -144,7 +144,7 @@ The total allocated budget for this project is $5,454.34 which will be distribut
    - Database: SQL (PostgreSQL in production, SQLite for local and testing environments)
 
 **5. Required Development Tools:**
-- Version Control: Git (GitHub).
+- Version Control: Git.
 - Frontend Development: Visual Studio Code with support for Vue.js, HTML, CSS, and JavaScript.
 - Backend Development:
    - Python 3.11.5 with Flask, Flask-SQLAlchemy, and associated libraries.
