@@ -240,6 +240,7 @@ Describe the purpose of each environments and the components they are made of.
 -->
 The release strategy is designed to ensure a smooth deployment of the code and infrastructure onto the 3 environments: local development, cloud development, and UAT environment. GitHub Actions are used for Continuous Integration/Continuous Deployment (CI/CD) and the GitHub Flow branching model is used to manage changes and releases. 
 
+
 **- Stage 1: Development:**
   - The new features and required changes will be integrated/developed in a branch separate from the main and every time new changes are made locally, they are committed and pushed to the branch in GitHub. 
   - Code is then merged into the development branch when the feature developments are complete and the tests are passed.
@@ -260,6 +261,7 @@ The release strategy is designed to ensure a smooth deployment of the code and i
 - Once all 4 stages have been completed, the code will be ready to be released to the production environment, where it will be open and available for use. 
 
 Elements needed for each stage:
+
 **- stage 1:**
 - GitHub Flow branching model: A separate branch is created for new changes/features to be committed to.
 - Node.js and Vue.js: for frontend development running locally on the app.
