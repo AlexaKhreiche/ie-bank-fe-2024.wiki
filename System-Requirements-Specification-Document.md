@@ -276,14 +276,14 @@ Elements needed for each stage:
 - Monitoring Tools: Application Insights to track performance and errors during testing.
 
 **- stage 3:**
-GitHub: a pull request is created to merge the changes from the development branch to the main branch.
-Code Review Process: the code is reviewed to ensure there are no issues before deploying to UAT.
-GitHub Actions: automatically deploys the code to the UAT environment once the pull request is approved. 
-Azure App Service (UAT): hosts the UAT environment for testing with stakeholders.
-Azure PostgreSQL (UAT): the UAT database.
+- GitHub: a pull request is created to merge the changes from the development branch to the main branch.
+- Code Review Process: the code is reviewed to ensure there are no issues before deploying to UAT.
+- GitHub Actions: automatically deploys the code to the UAT environment once the pull request is approved. 
+- Azure App Service (UAT): hosts the UAT environment for testing with stakeholders.
+- Azure PostgreSQL (UAT): the UAT database.
 
 **- Stage 4:**
-Stakeholders and Business Analysts: they will perform user acceptance testing to make sure that all the features meet business requirements and provide feedback/request changes if necessary.
+- Stakeholders and Business Analysts: they will perform user acceptance testing to make sure that all the features meet business requirements - and provide feedback/request changes if necessary.
 
 **- stage 5:**
 - Not in the scope of the required update for October 13, but it is assumed to follow the same strategy used in this project such that GitHub - Actions will be used to trigger the final deployment to the production environment after all validations and tests are done and passed.
