@@ -219,6 +219,21 @@ Describe the purpose of each environments and the components they are made of.
    - Backend: The backend consists of a Flask API, which runs locally using Python.
    - Database: A lightweight SQLite database used for local data storage.
 
+**2. Cloud Development Environment:**
+- Purpose of the Environment: The purpose of the cloud environment is to test the application that we have developed locally on a cloud setup. This is done to ensure that the application is able to run in different environments and to detect if there are any issues that appear when trying to deploy them so that they can be taken care of early in the development process. This helps us identify and fix problems that would not appear in the local environment.
+- Components:
+   - Frontend: Deployed via Azure App Service, running the Vue.js frontend in a cloud setting.
+   - Backend: The Flask API is deployed to the cloud using Azure App Service, where Python is configured to run Flask on a scalable server.
+    - CI/CD: GitHub Actions are used for continuous integration and continuous deployment to the cloud environment when code is pushed to the relevant branches (non-main branches).
+
+**3. User Acceptance Environment (UAT):**
+- Purpose of UAT environment: this environment serves as the last final test environment before the system is deployed to production. End users, stakeholders, and others are able to interact with the application at this point to make reviews, provide feedback, and more. The UAT environment mimics the actual production environment as closely as possible allowing for a preview of what will happen on production day. 
+- Components:
+   - Frontend: Deployed on Azure App Service with the same configurations as the production environment ensuring consistency.
+   - Backend: Flask API deployed on Azure App Service (same as production). Azure PostgreSQL Flexible Server is used for the database, using the same configuration as production (Burstable Standard_B1ms tier).
+   - Azure Application Insights is used to monitor the performance and check for errors, and user behavior in the UAT environment (ensures that any issues are detected before production release)
+   - CI/CD: GitHub Actions used for automated deployment to UAT upon merging code into the main branch / triggering a pull request to main.
+
 ### Release strategy
 
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
