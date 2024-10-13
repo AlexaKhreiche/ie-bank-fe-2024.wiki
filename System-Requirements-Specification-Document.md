@@ -162,13 +162,15 @@ The total allocated budget for this project is $5,454.34 which will be distribut
    - Visual Studio Code as the IDE for both backend and frontend development.
    - Python Virtual Environments on the backend.
 
-**6. Handling of Security Requirements:**
-The system must comply with the security policies and restrictions. The system must enforce strict measures to ensure proper handling of user information and data integrity. This constraints adds additional pressure on the developers to ensure the proper measures are taken. 
+**6. Potential Risks:**
+1. Unexpected bugs and crashes: Developers may encounter unexpected bugs or crashes throughout the project development and must be prepared with a problem-solving approach.
+2. Delays: A potential risk includes setbacks that may delay project completion.
+3. Unfamiliar tools: Developers may encounter and have to work with tools that they are unfamiliar with.
+4. Inefficient coding: A potential common risk includes coders being too invested in a specific section of code which may lead to extensive coding with no added value. 
+5. Failure with testing: Developers may encounter failed attempts with testing and must be able to resolve the errors and ensure adequate and proper testing of the system. 
+6. Deployment Issues: A common potential risk includes multiple setbacks when attempting to deploy the environment into different environments - project members must be prepared to deal with such setbacks and ensure enough time is allocated to deal with them
 
-**7. Potential Risks:**
-Potential risks must be explored by members of the team to ensure proper caution taken to avoid such occurrences, thereby requiring more work by the team. 
-
-**8. Policies and regulations:**
+**7. Policies and regulations:**
 Both the team members and the system must align with a set of policies and regulations. Breaches of the policies and regulations must contain consequences and will not be tolerated. 
 
 ## General System Description
