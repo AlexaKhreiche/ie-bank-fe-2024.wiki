@@ -212,6 +212,12 @@ Reference links:
 
 Describe the purpose of each environments and the components they are made of.
 -->
+**1. Local development environment:**
+- Purpose of the Environment: The purpose of the local development environment is to build, test, and debug the codes locally before we deploy them to the cloud or UAT environment. This is to ensure everything works on our local computers first, so we can make all the necessary changes, updates, or fix the errors encountered without affecting the other environments. 
+- Components: 
+   - Frontend: The components of the local development environment are firstly the frontend which includes the Vue.js application running locally through Node.js allowing us to run JavaScript code outside the browser. 
+   - Backend: The backend consists of a Flask API, which runs locally using Python.
+   - Database: A lightweight SQLite database used for local data storage.
 
 ### Release strategy
 
