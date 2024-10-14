@@ -524,7 +524,7 @@ Reference links:
 
 3. Scheduled Downtime:
 - Maintenance cannot last for more than 5 hours per month and must only take place after peak times (1 AM-6 AM)  
-- Users must be notified about any scheduled downtime users 72 hours before its schedule. 
+- Users must be notified about any scheduled downtime 72 hours before its schedule. 
 
 4. System Monitoring and Alerts:
 - The system must have real-time monitoring to detect any issues.
