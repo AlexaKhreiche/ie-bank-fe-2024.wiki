@@ -672,6 +672,7 @@ Reference links:
 | **Preconditions** | The user must have already created an account. |
 | **Postconditions** | The user’s account details are saved with the latest changes. |
 
+
 | Use Case 3  | Delete User Account |
 |----------------|---------------------|
 | **Summary**    | A user can delete their existing account. |
