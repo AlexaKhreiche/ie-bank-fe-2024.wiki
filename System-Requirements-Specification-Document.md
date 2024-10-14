@@ -479,23 +479,23 @@ Reference links:
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
 -->
 1. Authentication 
-- Description: The system must implement an authentication mechanism so that no unauthorized users access any of the environments.
-- Authentication of coders, using Azure Active Directory to manage access permissions and Role-Based Access Control (RBAC) to decide who can change certain critical resources.
+- The system must implement an authentication mechanism so that no unauthorized users can access any of the environments.
+- implementing Azure Active Directory to manage access permissions and Role-Based Access Control (RBAC) to decide who can change certain certain resources.
 
 2. Data Encryption
-- Description: All important user data, such as personal details and account information, must be encrypted to keep it secure.
-- Encrypt data in the SQLite database for testing, and ensure all communication between the backend and front end uses HTTPS protocol for secure transmission.
+- Description: All important user data such as personal details and account information must be encrypted to keep it secure and unexposed.
+- Encrypt data in the SQLite database for testing and ensure all communication between the backend and front end uses HTTPS protocol for security.
 
 3. Logging and Monitoring
 - Description: The system must monitor and log activity to catch any unauthorized access or breaches.
-- Using basic logging during testing and using Azure’s application insights and logs to detect such breaches. 
+- Using basic logging during testing and using Azure’s application insights and logs to detect breaches. 
 
 4.  Firewalls
-- Description: The system requires firewalls to block unauthorized users from accessing critical data from the backend and database.
+- Description: The system requires firewalls to block unauthorized people from accessing sesnsitive data from the backend and database.
 - Using Azure Firewall & restricting API & restricting API access to specific IP addresses. 
 
 5. Secure Remote Access (VPN)
-- Description: using Virtual Private Networks (VPNs) to provide secure remote access for employees working remotely.
+- Description: using Virtual Private Networks (VPNs) to provide secure remote access for employees that are working remotely.
 - A VPN will encrypt the internet traffic, ensuring that sensitive data transmitted over public network is protected from interception. 
 
 
@@ -514,24 +514,24 @@ Reference links:
 -->
 
 1. System Availability:
-- Description: The system must be available 24/7.
+- The system must be available 24/7.
 - Maintenance should happen outside business hours, outside of peak time. 
 - Azure App Service and Azure PostgreSQL must meet the 100% uptime
 
 2. Recovery from crashes: 
-- Description: In case the system crashes, the system must recover in a maximum of 3 minutes.   
+- In case the system crashes, the system must recover in a maximum of 3 minutes.   
 - using Azure Availability Zones for redundancy and automatic failover for Azure PostgreSQL.
 
 3. Scheduled Downtime:
-- Description: Maintenance cannot last for more than 5 hours per month and must only take place after peak times (1 AM-6 AM)  
+- Maintenance cannot last for more than 5 hours per month and must only take place after peak times (1 AM-6 AM)  
 - Users must be notified about any scheduled downtime users 72 hours before its schedule. 
 
 4. System Monitoring and Alerts:
-- Description: The system must have real-time monitoring to detect any issues.
+- The system must have real-time monitoring to detect any issues.
 - Using Azure Application Insights to track the system with alerts for any problems.
 
 5. Backup System: 
-- Description: The system must have backups to ensure no critical data loss.
+- The system must have backups to ensure no important data loss.
 - Enable Point-in-Time Recovery (PITR) for PostgreSQL and Auto-Scaling for Azure App Service.
 
 ### Recoverability
@@ -545,23 +545,23 @@ Reference links:
 -->
 
 1. Point-in-Time Recovery (PITR) for Database:
-- Description: In case of any crash, the system must be able to recover the database to any instance in the past week to minimize data loss. 
+- In case of any crash, the system must be able to recover the database to any instance in the past week to minimize data loss. 
 - Enable PITR for PostgreSQL with automated backups.
 
 2. Automated Backups:
-- Description: Daily automated backups must be enabled for the database. 
+- Daily automatic backups must be enabled for the database. 
 - Backups must be stored in a secure location and available for use at the point of failure.  
 
 3. regular recovery testing:
-- Description: the recovery strategies should be regularly tested so that at times of crashes, the appropriate measures can be taken and we are ensured that they will work as expected. 
+- the recovery strategies should be regularly tested so that at times of crashes, the appropriate measures can be taken and we are ensured that they will work as expected. 
 - Weekly recovery testing will take place to simulate failures and ensure the system can meet the recovery goals.
 
 4. Crash Alerts:
-- Description: The system must have automatic immediate alerts when a crash happens so that it can be attended to as quickly as possible.  
+- The system must have automatic immediate alerts when a crash happens so that it can be attended to as quickly as possible.  
 - real-time alerts using Azure Monitor or Application Insights to receive notifications of any problems in the system in real-time. 
 
 5. Data Integrity Verification:
-- Description: After any recovery that takes place due to problems, the system must ensure that the integrity of the recovered data is maintained to prevent any data corruption.
+- After any recovery that takes place due to problems, the system must ensure that the integrity of the recovered data is maintained to prevent any data corruption.
 - Automated integrity checks after recovery to verify that the restored database is accurate and consistent. 
 
 
@@ -573,23 +573,23 @@ Reference links:
 - Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
 -->
 1. Constant Availability of Services:
-- Description: essential services like login and account management must always be available, even during a disaster.
+- essential services like login and account management must always be available, even during a disaster.
 - Using Azure Availability Zones to ensure 24/7 access to critical services.
 
 2. Disaster Recovery Plan 
-- Description: The system must have a disaster recovery plan and mechanisms to switch to backup servers in case of a system failure or crash.
+- The system must have a disaster recovery plan to switch to backup servers in case of a system failure or crash.
 - Using cloud-based services such as Azure Availability Zones ensures that the system can still be used even if one region fails. This strategy helps maintain service continuity, prevent data loss, and ensure users have full-time access to essential services.
 
 3. Protection of Data During Disaster: 
-- Description: The system must implement a mechanism to ensure that all important data does not get lost during and after a disaster.  
+- The system must implement a mechanism to ensure that all important data does not get lost during and after a disaster.  
 - Using a mechanism such as data replication ensures that critical data is continuously copied to different locations. Azure Geo-Redundant Storage allows us to do this by automatically replicating data to other regions. 
 
 4. Notifications During Disaster:
-- Description: There must be a notifying mechanism used to alert stakeholders and users during large system crashes.
+- There must be a notifying mechanism used to alert stakeholders and users during large system crashes.
 - Automated notifications can be sent through email to keep everyone updated about the status of the system so that the appropriate actions can take place quickly. 
 
 5. Regular Testing
-- Description: there must be regular testing done to ensure that there are no weaknesses in the system that could lead to disasters.  
+- there must be regular testing done to ensure that there are no weaknesses in the system that could lead to disasters.  
 - Using Azure Security Center, we can run regular diagnostics on the system to test everything from the network security to performance bottlenecks. 
 
 ### Cost management
@@ -603,12 +603,12 @@ Reference links:
 -->
 
 1. Cloud Cost Monitoring and Alerts:
-- Description: The system must use real-time cost monitoring tools to track usage of cloud resources and send alerts when spending exceeds a set budget.  
-- using Azure Cost Management, allows teams to monitor their current cloud resource usage and spending in real-time. 
+- The system must use real-time cost monitoring tools to track usage of cloud resources and send alerts when spending exceeds a set limit/budget.  
+- using Azure Cost Management allows for monitoring cloud resource usage and spending in real-time. 
 
 2. Deallocation of unused/inactive resources:
-- Description: The system must automatically deallocate unused resources to avoid unnecessary spending.
-Resources such as virtual machines that are left running for a long time and are not being used will result in high costs. Implementing automated deallocation for non-essential services outside of peak outers will help reduce the high costs of resources. 
+- The system must automatically deallocate unused resources to avoid unnecessary spending. 
+Implementing automated deallocation for non-essential services outside of peak hours will help reduce spendings. 
 - Using Azure Automation or AWS Auto-Scaling to manage this ensuring resources are only active when needed/are being used. 
 
 3. Using free plans: 
@@ -638,24 +638,24 @@ Reference links:
 -->
 
 1. Regular Updates:
-- Description: the system must be constantly up to date with new technologies integrated to support functionality, ease of use, system features, security measures, and more to enhance user experience. 
+- the system must be constantly up to date with new technologies integrated to support functionality, ease of use, and more to enhance user experience. 
 - Using Azure's automatic patching will help ensure that the critical systems are updated regularly without having to do it manually.
 
 2. Customer Feedback-Loop:
-- Description: a customer feedback loop should be used to maintain customer loyalty and support and enhance system quality by implementing requested features and improvements. 
+- a customer feedback loop should be used to maintain customer loyalty and support and enhance system quality by implementing requested features and improvements. 
 
 3. Monthly system performance reports:
-- Description: The system should generate monthly reports indicating frequently seen issues, vulnerabilities, or bizarre activity seen during that month.
+- The system should generate monthly reports indicating frequently seen issues, vulnerabilities, or irregular activity seen during that month.
 - This allows for regular issues to be addressed and prevention strategies to be implemented to ensure vulnerabilities do not cause problems in the future. 
 - Using tools such as Azure Monitor or AWS CloudWatch allows us to gather the system performance data needed so vulnerabilities and weaknesses can be identified and prevention strategies can be applied.
 
 4. Using Version Control
-- Description: All changes made to the software must be documented and version-controlled in case of a crash or incorrect implementation of something, it can be traced and viewed to fix the error-causing changes. 
+- All changes made to the software must be documented and version-controlled in case of a crash or incorrect implementation of something, it can be traced and viewed to fix the error-causing changes. 
 - Using version control such as Git - Git takes ‘screenshots’ of the code at each stage of development. These snapshots allow us to have history logs of the code in case any change causes some time of error that can be reversed or fixed. 
 
 5. Database Maintenance 
-Description: The databases must be regularly maintained and checked to ensure that it is working properly and is optimized to ensure performance doesn't worsen over time.
-Regular database maintenance such as clearing unused data is crucial to ensure fast and reliable access to the database. Tools like Azure SQL Database Advisor can be used to maintain the database and the chance of downtime. 
+- The databases must be regularly maintained and checked to ensure that it is working properly and is optimized to ensure performance doesn't worsen over time.
+- Regular database maintenance such as clearing unused data is crucial to ensure fast and reliable access to the database. Tools like Azure SQL Database Advisor can be used to maintain the database and the chance of downtime. 
 
 
 ## Software modelling
