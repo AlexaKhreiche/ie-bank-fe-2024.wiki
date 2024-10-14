@@ -652,6 +652,14 @@ Reference links:
 
 -->
 
+| Use Case Name  | Create a User Account |
+|----------------|-----------------------|
+| **Summary**    | In order for a user to be able to utilize the system and its functions, a new user must create an account. |
+| **Basic Flow** | 1. The use case starts when the user indicates that they want to create an account.  <br> 2. The system requests the following user information: Name, Currency, and Country. <br> 3. The user enters their name, currency, and country. <br> 4. The system checks that all fields have been entered with valid data. <br> 5. The system assigns the user a unique account number/ID. <br> 6. The system displays the user's Account Name, Number, Balance, Currency, Country, and Status, as well as available actions (Edit/Delete). |
+| **Alternative Flows** | **Step 4**: If the user fails to enter any required fields, a “Please fill in this field” message is displayed, and the use case repeats from step 4. |
+| **Extension Points** | None |
+| **Preconditions** | The user must have an internet connection. |
+
 ### Entity relationship diagram
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
