@@ -655,20 +655,27 @@ Reference links:
 | Use Case 1  | Create a User Account |
 |----------------|-----------------------|
 | **Summary**    | In order for a user to be able to utilize the system and its functions, a new user must create an account. |
-| **Basic Flow** | 1. The use case starts when the user indicates that they want to create an account.  <br> 2. The system requests the following user information: Name, Currency, and Country. <br> 3. The user enters their name, currency, and country. <br> 4. The system checks that all fields have been entered with valid data. <br> 5. The system assigns the user a unique account number/ID. <br> 6. The system displays the user's Account Name, Number, Balance, Currency, Country, and Status, as well as available actions (Edit/Delete). |
-| **Alternative Flows** | **Step 2**: If the user fails to enter any required fields, a “Please fill in this field” message is displayed, and the use case repeats from step 4. |
+| **Basic Flow** | 1. The user indicates that they want to create an account. <br> 2. The system requests a Name, Currency, and Country. <br> 3. The user enters their name, currency, and country. <br> 4. The system checks that all fields have been entered with user data. <br> 5. The system assigns the user a unique account number/ID. <br> 6. The system displays the user's Account Name, Number, Balance, Currency, Country, Status, and Actions (Edit/Delete), as well as an “Account Created Successfully!” message. |
+| **Alternative Flows** | **Step 4**: If the user fails to enter any of the fields, a “please fill in this field” message is displayed and the use case repeats from step 4. |
 | **Extension Points** | None |
 | **Preconditions** | The user must have an internet connection. |
-| **Postconditions** | The user can now edit their account details. |
+| **Postconditions** | The user can now edit or delete their account details if they wish to. |
 
-
-| Use Case 2  | Modify User Account Details |
-|----------------|----------------------------|
-| **Summary**    | A user can update account information including changes to their Name, Country, and/or Currency. |
-| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user enters ‘create account’. <br> 3. The user navigates to their account details. <br> 4. The user enters ‘edit’ under Actions. <br> 5. The user updates their information as needed. <br> 6. The system checks that all fields have inputs. <br> 7. The system displays the user’s account information with the updated fields. |
-| **Alternative Flows** | **Step 5**: If the user attempts to modify the account with any missing field, a “please fill in this field” message is displayed and the use case repeats from step 6. |
+| Use Case 2  | Update User Account Name |
+|----------------|--------------------------|
+| **Summary**    | A user can update their account Name. |
+| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user enters ‘create account’. <br> 3. The user navigates to their account details. <br> 4. The user enters ‘Edit’ under Actions. <br> 5. The user updates their Name with the changes wanted. <br> 6. The system checks that the input has not been left empty. <br> 7. The system displays the user’s account information with the updated name and an “Account Updated Successfully” message. |
+| **Alternative Flows** | **Step 5**: If the user attempts to modify the account name and leaves the field empty, a “please fill in this field” message is displayed and the use case repeats from step 6. |
 | **Preconditions** | The user must have already created an account. |
 | **Postconditions** | The user’s account details are saved with the latest changes. |
+
+| Use Case 3  | Delete User Account |
+|----------------|---------------------|
+| **Summary**    | A user can delete their existing account. |
+| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user enters ‘create account’. <br> 3. The user navigates to their account details. <br> 4. The user enters ‘Delete’ under Actions. <br> 5. The system deletes the account, removes it from the display, and outputs an “Account Deleted Successfully!” message. |
+| **Alternative Flows** | None |
+| **Preconditions** | The user must have already created an account. |
+| **Postconditions** | The user’s account is deleted from the system. |
 
 
 ### Entity relationship diagram
