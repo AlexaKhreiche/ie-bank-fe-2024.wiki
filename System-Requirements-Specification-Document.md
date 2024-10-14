@@ -207,7 +207,7 @@ Reference links:
 -->
 ![IMG_98605813E045-1 2](https://github.com/user-attachments/assets/ecbb8612-ce03-4e06-a21e-7ddcccb90afa)
 
-Necessary Components:
+**Necessary Components:**
 1. GitHub Repositories: 
    - Frontend: ie-bank-fe-2024
    - Backend: ie-bank-be-2024
