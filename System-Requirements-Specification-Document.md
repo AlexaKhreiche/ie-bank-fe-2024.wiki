@@ -298,6 +298,7 @@ Elements needed for each stage:
 - Describe the outputs required: such as report formats, plotting, etc. 
 - Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
 -->
+
 # 1 - Create Account
 **Description:** Users must be able to create a bank account.  
 **Input:** Users must manually enter their data (full name, country, form of ID).  
