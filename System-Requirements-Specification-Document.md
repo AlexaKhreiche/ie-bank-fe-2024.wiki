@@ -545,6 +545,25 @@ Reference links:
 Reference links:
 - Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
 -->
+1. Constant Availability of Services:
+- Description: essential services like login and account management must always be available, even during a disaster.
+- Using Azure Availability Zones to ensure 24/7 access to critical services.
+
+2. Disaster Recovery Plan 
+- Description: The system must have a disaster recovery plan and mechanisms to switch to backup servers in case of a system failure or crash.
+- Using cloud-based services such as Azure Availability Zones ensures that the system can still be used even if one region fails. This strategy helps maintain service continuity, prevent data loss, and ensure users have full-time access to essential services.
+
+3. Protection of Data During Disaster: 
+- Description: The system must implement a mechanism to ensure that all important data does not get lost during and after a disaster.  
+- Using a mechanism such as data replication ensures that critical data is continuously copied to different locations. Azure Geo-Redundant Storage allows us to do this by automatically replicating data to other regions. 
+
+4. Notifications During Disaster:
+- Description: There must be a notifying mechanism used to alert stakeholders and users during large system crashes.
+- Automated notifications can be sent through email to keep everyone updated about the status of the system so that the appropriate actions can take place quickly. 
+
+5. Regular Testing
+- Description: there must be regular testing done to ensure that there are no weaknesses in the system that could lead to disasters.  
+Using Azure Security Center, we can run regular diagnostics on the system to test everything from the network security to performance bottlenecks. 
 
 ### Cost management
 
