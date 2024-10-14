@@ -159,7 +159,7 @@ The total allocated budget for this project is $5,454.34 which will be distribut
    - Azure PostgreSQL Flexible Server for the database.
    - Azure Application Insights for monitoring.
 - Development Environment:
-   - Visual Studio Code as the IDE for both backend and frontend development.
+   - Visual Studio Code used as the IDE for both backend and the frontend.
    - Python Virtual Environments on the backend.
 
 **6. Potential Risks:**
@@ -182,15 +182,15 @@ The total allocated budget for this project is $5,454.34 which will be distribut
 <!-- TODO: Describe the functions of each component and identify the respective interfaces (frontend, backend, database)
  -->
 **1. Frontend:**
-- Function: The front end works as the user interface for the web application, it allows users to access and manage their bank accounts and submit data such as creating new accounts and specifying their country. Users interact directly with the front end via a web browser.
-- Interfaces: The front end communicates with the backend through RESTful APIs. It makes requests to the backend and receives JSON responses from the API.
+- Function: The front end is the backbone of the user interface for the web application -  it allows users to access and manage their bank accounts and enter data into the system such as creating new accounts and adding their country. Users interact directly with the front end through a web browser.
+- Interfaces: The front end communicates with the backend through RESTful APIs - it makes requests to the backend and receives JSON responses from the API.
 
 **2. Backend:**
-- Function: The backend is responsible for processing business logic, handling requests from the frontend, performing operations, and ensuring that the data is passed to and from the database. The backend interacts with the front end (through APIs) and the database (through SQLAlchemy).
-- Interfaces: The backend exposes RESTful APIs that the frontend calls to fetch or update data. It also interfaces with the database (PostgreSQL in production, SQLite in development) using SQLAlchemy.
+- Function: The backend is responsible for handling requests from the frontend, performing the needed tasks, and ensuring that the data is passed to and from the database correctly. The backend interacts with the front end (through APIs) and the database (through SQLAlchemy).
+- Interfaces: The backend exposes RESTful APIs that the frontend calls to fetch or update data. 
 
 **3. Database:**
-- Function: The database stores all the data, such as user information, account details, and any additional data related to the bank accounts. The backend communicates with the database to retrieve the data needed.
+- Function: The database stores all the data such as user information and account details, and any additional data. The backend communicates with the database to get the data needed.
 - Interfaces: The backend interacts with the database to retrieve, insert, update, and delete records. SQLAlchemy is used to abstract the database interactions.
 
 ### Infrastructure Architecture design
