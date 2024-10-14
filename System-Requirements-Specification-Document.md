@@ -674,14 +674,15 @@ Reference links:
 
 ![IMG_BBF06270ADA7-1](https://github.com/user-attachments/assets/c8d4480c-740a-40d6-a7b6-2c5d1ee9cb27)
 
-
 | Use Case 3  | Delete User Account |
 |----------------|---------------------|
 | **Summary**    | A user can delete their existing account. |
-| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user enters ‘create account’. <br> 3. The user navigates to their account details. <br> 4. The user enters ‘Delete’ under Actions. <br> 5. The system deletes the account, removes it from the display, and outputs an “Account Deleted Successfully!” message. |
+| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user selects ‘Manage Accounts’. <br> 3. The system redirects the user to the Account Management page. <br> 4. The user navigates to their account details and enters ‘Delete’ under Actions. <br> 5. The system deletes the account, removes it from the display, and outputs an “Account Deleted Successfully!” message. |
 | **Alternative Flows** | None |
 | **Preconditions** | The user must have already created an account. |
 | **Postconditions** | The user’s account is deleted from the system. |
+
+![IMG_5852ACC8C9D7-1](https://github.com/user-attachments/assets/dcf5ddcc-9188-47f7-a383-0ed32fe3e158)
 
 
 ### Entity relationship diagram
