@@ -661,8 +661,8 @@ Reference links:
 | **Preconditions** | The user must have an internet connection. |
 | **Postconditions** | The user can now edit or delete their account details if they wish to. |
 
+![IMG_01CAC67630CE-1](https://github.com/user-attachments/assets/b959af4e-5bdb-4a1f-a8c0-b9f354b61983)
 
-![IMG_67DC5727B78D-1](https://github.com/user-attachments/assets/ed3c478f-e604-47ed-abae-b7d7ea15cb16)
 
 
 | Use Case 2  | Update User Account Name |
