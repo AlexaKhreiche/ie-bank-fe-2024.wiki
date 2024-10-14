@@ -652,14 +652,15 @@ Reference links:
 
 -->
 
-| Use Case 1  | Create a User Account |
+| Use Case Name  | Create a User Account |
 |----------------|-----------------------|
 | **Summary**    | In order for a user to be able to utilize the system and its functions, a new user must create an account. |
-| **Basic Flow** | 1. The user indicates that they want to create an account. <br> 2. The system requests a Name, Currency, and Country. <br> 3. The user enters their name, currency, and country. <br> 4. The system checks that all fields have been entered with user data. <br> 5. The system assigns the user a unique account number/ID. <br> 6. The system displays the user's Account Name, Number, Balance, Currency, Country, Status, and Actions (Edit/Delete), as well as an “Account Created Successfully!” message. |
-| **Alternative Flows** | **Step 4**: If the user fails to enter any of the fields, a “please fill in this field” message is displayed and the use case repeats from step 4. |
+| **Basic Flow** | 1. The user selects ‘Manage Accounts’ from the home page. <br> 2. The system redirects the user to the Account Management page. <br> 3. The user selects ‘Create Account’. <br> 4. The system requests a Name, Currency & Country. <br> 5. The user enters their name, currency, and country. <br> 6. The system checks that all fields have been entered with user data. <br> 7. The system assigns the user a unique account number/ID. <br> 8. The system displays the user's Account Name, Number, Balance, Currency, Country, Status, and Actions (Edit/Delete), as well as an “Account Created Successfully!” message. |
+| **Alternative Flows** | **Step 4**: If the user fails to enter any of the fields, a “please fill in this field” message is displayed, and the use case repeats from step 4. |
 | **Extension Points** | None |
 | **Preconditions** | The user must have an internet connection. |
 | **Postconditions** | The user can now edit or delete their account details if they wish to. |
+
 
 ![IMG_67DC5727B78D-1](https://github.com/user-attachments/assets/ed3c478f-e604-47ed-abae-b7d7ea15cb16)
 
