@@ -659,6 +659,7 @@ Reference links:
 | **Alternative Flows** | **Step 4**: If the user fails to enter any required fields, a “Please fill in this field” message is displayed, and the use case repeats from step 4. |
 | **Extension Points** | None |
 | **Preconditions** | The user must have an internet connection. |
+| **Postconditions** | The user can now edit their account details. |
 
 ### Entity relationship diagram
 
