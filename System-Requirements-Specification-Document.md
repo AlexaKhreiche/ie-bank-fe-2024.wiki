@@ -451,6 +451,26 @@ Reference links:
 - Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview-security
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
 -->
+1. Authentication 
+- Description: The system must implement an authentication mechanism so that no unauthorized users access any of the environments.
+- Authentication of coders, using Azure Active Directory to manage access permissions and Role-Based Access Control (RBAC) to decide who can change certain critical resources.
+
+2. Data Encryption
+- Description: All important user data, such as personal details and account information, must be encrypted to keep it secure.
+- Encrypt data in the SQLite database for testing, and ensure all communication between the backend and front end uses HTTPS protocol for secure transmission.
+
+3. Logging and Monitoring
+- Description: The system must monitor and log activity to catch any unauthorized access or breaches.
+- Using basic logging during testing and using Azure’s application insights and logs to detect such breaches. 
+
+4.  Firewalls
+- Description: The system requires firewalls to block unauthorized users from accessing critical data from the backend and database.
+- Using Azure Firewall & restricting API & restricting API access to specific IP addresses. 
+
+5. Secure Remote Access (VPN)
+- Description: using Virtual Private Networks (VPNs) to provide secure remote access for employees working remotely.
+- A VPN will encrypt the internet traffic, ensuring that sensitive data transmitted over public network is protected from interception. 
+
 
 ### Availability and reliability
 
