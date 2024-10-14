@@ -612,15 +612,15 @@ Implementing automated deallocation for non-essential services outside of peak h
 - Using Azure Automation or AWS Auto-Scaling to manage this ensuring resources are only active when needed/are being used. 
 
 3. Using free plans: 
-- Description: The system should use the available free plans of cloud providers whenever possible to reduce costs.
+- The system should use the available free plans of cloud providers whenever possible to reduce costs.
 - By leveraging free plans for non-critical jobs, costs will significantly reduce - Use Azure Free Services. 
 
 4. Monthly Spending Reports:
-- Description: Monthly spending reports should be generated to be able to identify where high costs are coming from and identify if unnecessary spending on resources is taking place. 
+- Monthly spending reports should be generated to be able to identify where high costs are coming from and identify if unnecessary spending on resources is taking place. 
 - Using Azure Cost Management to produce these detailed spending reports. Allows us to identify where and how budgets are budgets spent. 
 
 5. Scaling Resources during peak times: 
-- Description: the system should be able to automatically allocate and deallocate resources based on demand. During peak hours, more resources should be allocated and then deallocated when they are not needed anymore. 
+- the system should be able to automatically allocate and deallocate resources based on demand. During peak hours, more resources should be allocated and then deallocated when they are not needed anymore. 
 - Azure Autoscaling allows for dynamic scaling of resources based on demand and ensures that you only pay for the resources you use. 
 
 
