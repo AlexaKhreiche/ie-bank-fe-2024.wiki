@@ -563,7 +563,7 @@ Reference links:
 
 5. Regular Testing
 - Description: there must be regular testing done to ensure that there are no weaknesses in the system that could lead to disasters.  
-Using Azure Security Center, we can run regular diagnostics on the system to test everything from the network security to performance bottlenecks. 
+- Using Azure Security Center, we can run regular diagnostics on the system to test everything from the network security to performance bottlenecks. 
 
 ### Cost management
 
