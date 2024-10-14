@@ -661,7 +661,8 @@ Reference links:
 | **Preconditions** | The user must have an internet connection. |
 | **Postconditions** | The user can now edit or delete their account details if they wish to. |
 
-![IMG_6AADFCF7BE1C-1](https://github.com/user-attachments/assets/d285ff2d-7240-4253-9968-94c00905ee51)
+![IMG_92A7A3CAAADD-1](https://github.com/user-attachments/assets/6d5a4a83-3ae9-44e0-8471-8d2e41991476)
+
 
 
 
