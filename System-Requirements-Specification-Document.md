@@ -207,7 +207,31 @@ Reference links:
 -->
 ![IMG_98605813E045-1 2](https://github.com/user-attachments/assets/ecbb8612-ce03-4e06-a21e-7ddcccb90afa)
 
+Necessary Components:
+1. GitHub Repositories: 
+   - Frontend: ie-bank-fe-2024
+   - Backend: ie-bank-be-2024
+   - Infrastructure: ie-bank-infra-2024
 
+2. Azure Secrets and Environmental Variables:
+   - The Azure credentials and environment variables are necessary to deploy to the development and UAT environments.
+
+3. Resource Groups:
+   - DEV environment: BCSAI2024-DEVOPS-STUDENTS-A-DEV
+   - UAT environment: BCSAI2024-DEVOPS-STUDENTS-A-DEV
+
+4. Azure App Service:
+   - Frontend: hosts the Vue.js frontend for both the development (Akhreiche-fe-dev) and the UAT (Akhreiche-fe-uat).
+   - Backend: hosts the Flask API backend for both the development (Akhreiche-be-dev) and the UAT (Akhreiche-be-uat).
+
+5. Azure PostgreSQL Flexible Server:
+   - Database for Development: Akhreiche-dbsv-dev is a PostgreSQL flexible server to store the user account information in the DEV environment.
+   - Database for UAT: Akhreiche-dbsv-uat is a PostgreSQL flexible server instance for UAT that mirrors the production setup for testing purposes.
+
+- Necessary Configurations:
+   - GitHub Actions: must be configured for CI/CD pipelines to automate testing and deployment whenever changes are committed to a branch.
+   - Azure Credentials: The Azure credentials must be configured as secrets to ensure we do not expose the sensitive data. 
+   - The resource groups listed above must be configured.
 
 ### Environments design
 
