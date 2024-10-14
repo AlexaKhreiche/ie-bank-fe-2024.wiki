@@ -711,23 +711,45 @@ Context Diagram (level 0 DFD):
 Testing Approach and Tests to be Performed: 
 - The testing techniques are used to ensure that the web Application works as expected and does not have any major issues. These tests focus on the backend, frontend, integration, and deployment:
 
-1. Unit Testing (Backend):
+**1. Unit Testing (Backend):**
 - Purpose: unit testing is used to validate that the individual units or modules of code such as the API endpoints are performing as expected in isolation from the rest of the code.
 - Example: each RESTful API method is tested for user management (ex: account creation and account deletion)
 - Tools: Pytest for testing the FlaskAPI endpoints 
 
-2. Functional Testing (Backend):
-- Purpose: the functional tests are used to ensure that the entire process works end-to-end in the backend. 
-- Example: testing account creation by inputting user data and ensuring that the data is being stored in the database. 
-- Tools: Postman for testing the API endpoints.
+**2. Functional Testing (Backend):**
+Purpose: the functional tests are used to ensure that the entire process works end-to-end in the backend. 
+Example: testing account creation by inputting user data and ensuring that the data is being stored in the database. 
+Tools: Postman for testing the API endpoints.
 
-3. Integration Testing (Frontend and Backend):
+**3. Integration Testing (Frontend and Backend):**
 - Purpose: integration testing is used to ensure that the integration between the front end (Vue.js) and the back end (Flask API) works correctly. 
 - Example: testing user interactions with the front end and ensuring that the data transfers to the backend with no issues and that the responses are displayed correctly to the user. 
+- This was tested by:
+   1. Trying the different user actions such as creating an account, editing account details, and deleting an account through the frontend UI.
+   2. Monitoring API requests: When the front end makes a request, we used Postman and browser developer tools to monitor the API calls sent to the Flask backend.
+   3. Validating the backend response: after the Flask API processed the request, we ensured that the responses (success, error messages) were correctly handled and displayed by the front end.
 
-4. Deployment testing (development environment):
+**4. Deployment testing (development environment):**
 - Purpose: deployment testing is used to ensure that the application can be successfully deployed to an environment without problems or errors. 
-- Tools: GitHub Actions for automating deployments and ensuring the application is deployed successfully to the development and UAT environments. 
+- Each of the separate sections, the frontend, backend, and infrastructure were deployed and tested by correcting errors until deployment became smooth and successful. 
+- Tools: GitHub Actions for automating deployments and ensuring the application is deployed successfully to the development environment when a commit is made or manually triggering it.
 
-5. User Acceptance Testing (UAT):
+**5. User Acceptance Testing (UAT):**
 - Purpose: The UAT is used to simulate real-world deployment to production scenarios so that we can validate that the system meets the business requirements, receive feedback from stakeholders, and add another layer of reassurance that no problems will be faced when trying to deploy to production. 
+- Each of the separate sections, the frontend, backend, and infrastructure were deployed to the UAT environment and tested by correcting errors until deployment became smooth and successful. 
+- Tools: GitHub Actions: To automate the deployment of the frontend and backend to the UAT environment when a pull request is made or by manually triggering the deployment. 
+
+**Links to each of the tests and Results:**
+- Unit Testing: https://github.com/AlexaKhreiche/ie-bank-be-2024/blob/main/tests/unit/test_model.py 
+- Functional Testing: https://github.com/AlexaKhreiche/ie-bank-be-2024/blob/main/tests/functional/test_routes.py 
+- Deployment Testing:
+   - Infrastructure: https://github.com/AlexaKhreiche/ie-bank-infra-2024/actions
+   - Backend: https://github.com/AlexaKhreiche/ie-bank-be-2024/actions 
+   - Frontend: https://github.com/AlexaKhreiche/ie-bank-fe-2024/actions 
+- UAT Environment:  
+- Backend:  https://akhreiche-be-uat.azurewebsites.net/ 
+- Frontend: http://akhreiche-fe-uat.azurewebsites.net/
+
+Results of Unit and Functional Testing: 
+<img width="458" alt="Screenshot 2024-10-14 at 17 42 48" src="https://github.com/user-attachments/assets/e042f217-59b0-4e47-afa7-3b2880a5adfc">
+
