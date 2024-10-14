@@ -466,6 +466,27 @@ Reference links:
 
 -->
 
+1. System Availability:
+- Description: The system must be available 24/7.
+- Maintenance should happen outside business hours, outside of peak time. 
+- Azure App Service and Azure PostgreSQL must meet the 100% uptime
+
+2. Recovery from crashes: 
+- Description: In case the system crashes, the system must recover in a maximum of 3 minutes.   
+- using Azure Availability Zones for redundancy and automatic failover for Azure PostgreSQL.
+
+3. Scheduled Downtime:
+- Description: Maintenance cannot last for more than 5 hours per month and must only take place after peak times (1 AM-6 AM)  
+- Users must be notified about any scheduled downtime users 72 hours before its schedule. 
+
+4. System Monitoring and Alerts:
+- Description: The system must have real-time monitoring to detect any issues.
+- Using Azure Application Insights to track the system with alerts for any problems.
+
+5. Backup System: 
+- Description: The system must have backups to ensure no critical data loss.
+- Enable Point-in-Time Recovery (PITR) for PostgreSQL and Auto-Scaling for Azure App Service.
+
 ### Recoverability
 
 <!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
