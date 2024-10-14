@@ -661,6 +661,16 @@ Reference links:
 | **Preconditions** | The user must have an internet connection. |
 | **Postconditions** | The user can now edit their account details. |
 
+
+| Use Case 2  | Modify User Account Details |
+|----------------|----------------------------|
+| **Summary**    | A user can update account information including changes to their Name, Country, and/or Currency. |
+| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user enters ‘create account’. <br> 3. The user navigates to their account details. <br> 4. The user enters ‘edit’ under Actions. <br> 5. The user updates their information as needed. <br> 6. The system checks that all fields have inputs. <br> 7. The system displays the user’s account information with the updated fields. |
+| **Alternative Flows** | **Step 4**: If the user attempts to modify the account with any missing field, a “please fill in this field” message is displayed and the use case repeats from step 6. |
+| **Preconditions** | The user must have already created an account. |
+| **Postconditions** | The user’s account details are saved with the latest changes. |
+
+
 ### Entity relationship diagram
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
