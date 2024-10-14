@@ -664,15 +664,15 @@ Reference links:
 ![IMG_92A7A3CAAADD-1](https://github.com/user-attachments/assets/6d5a4a83-3ae9-44e0-8471-8d2e41991476)
 
 
-
-
 | Use Case 2  | Update User Account Name |
 |----------------|--------------------------|
 | **Summary**    | A user can update their account Name. |
-| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user enters ‘create account’. <br> 3. The user navigates to their account details. <br> 4. The user enters ‘Edit’ under Actions. <br> 5. The user updates their Name with the changes wanted. <br> 6. The system checks that the input has not been left empty. <br> 7. The system displays the user’s account information with the updated name and an “Account Updated Successfully” message. |
-| **Alternative Flows** | **Step 5**: If the user attempts to modify the account name and leaves the field empty, a “please fill in this field” message is displayed and the use case repeats from step 6. |
+| **Basic Flow** | 1. The user navigates to the home page. <br> 2. The user selects ‘Manage Accounts’. <br> 3. The system redirects the user to the Account Management page. <br> 4. The user navigates to their account details and enters ‘Edit’ under Actions. <br> 5. The system requests the new input for ‘Name’. <br> 6. The user enters their Name with the changes wanted. <br> 7. The system checks that the input has not been left empty. <br> 8. The system displays the user’s account information with the updated name and an “Account Updated Successfully” message. |
+| **Alternative Flows** | **Step 6**: If the user attempts to modify the account name and leaves the field empty, a “please fill in this field” message is displayed, and the use case repeats from step 7. |
 | **Preconditions** | The user must have already created an account. |
 | **Postconditions** | The user’s account details are saved with the latest changes. |
+
+![IMG_BBF06270ADA7-1](https://github.com/user-attachments/assets/c8d4480c-740a-40d6-a7b6-2c5d1ee9cb27)
 
 
 | Use Case 3  | Delete User Account |
