@@ -205,6 +205,9 @@ Reference links:
 - Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
 -->
+![IMG_98605813E045-1 2](https://github.com/user-attachments/assets/ecbb8612-ce03-4e06-a21e-7ddcccb90afa)
+
+
 
 ### Environments design
 
