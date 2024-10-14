@@ -662,6 +662,9 @@ Reference links:
 ### Data flow diagram
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
+Context Diagram (level 0 DFD):
+<img width="976" alt="Screenshot 2024-10-14 at 13 13 26" src="https://github.com/user-attachments/assets/d37a805d-9aa1-42f9-a649-7bc688a0c628">
+
 
 ## Software Quality Assurance (SQA) requirements
 
