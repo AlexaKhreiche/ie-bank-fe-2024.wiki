@@ -483,19 +483,19 @@ Reference links:
 - implementing Azure Active Directory to manage access permissions and Role-Based Access Control (RBAC) to decide who can change certain certain resources.
 
 2. Data Encryption
-- Description: All important user data such as personal details and account information must be encrypted to keep it secure and unexposed.
+- All important user data such as personal details and account information must be encrypted to keep it secure and unexposed.
 - Encrypt data in the SQLite database for testing and ensure all communication between the backend and front end uses HTTPS protocol for security.
 
 3. Logging and Monitoring
-- Description: The system must monitor and log activity to catch any unauthorized access or breaches.
+- The system must monitor and log activity to catch any unauthorized access or breaches.
 - Using basic logging during testing and using Azure’s application insights and logs to detect breaches. 
 
 4.  Firewalls
-- Description: The system requires firewalls to block unauthorized people from accessing sesnsitive data from the backend and database.
+- The system requires firewalls to block unauthorized people from accessing sesnsitive data from the backend and database.
 - Using Azure Firewall & restricting API & restricting API access to specific IP addresses. 
 
 5. Secure Remote Access (VPN)
-- Description: using Virtual Private Networks (VPNs) to provide secure remote access for employees that are working remotely.
+- using Virtual Private Networks (VPNs) to provide secure remote access for employees that are working remotely.
 - A VPN will encrypt the internet traffic, ensuring that sensitive data transmitted over public network is protected from interception. 
 
 
