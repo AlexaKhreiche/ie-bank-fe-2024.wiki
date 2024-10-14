@@ -556,6 +556,27 @@ Reference links:
 - PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
 -->
 
+1. Cloud Cost Monitoring and Alerts:
+- Description: The system must use real-time cost monitoring tools to track usage of cloud resources and send alerts when spending exceeds a set budget.  
+- using Azure Cost Management, allows teams to monitor their current cloud resource usage and spending in real-time. 
+
+2. Deallocation of unused/inactive resources:
+- Description: The system must automatically deallocate unused resources to avoid unnecessary spending.
+Resources such as virtual machines that are left running for a long time and are not being used will result in high costs. Implementing automated deallocation for non-essential services outside of peak outers will help reduce the high costs of resources. using Azure Automation or AWS Auto-Scaling to manage this ensuring resources are only active when needed/are being used. 
+
+3. Using free plans: 
+- Description: The system should use the available free plans of cloud providers whenever possible to reduce costs.
+- By leveraging free plans for non-critical jobs, costs will significantly reduce - Use Azure Free Services. 
+
+4. Monthly Spending Reports:
+Description: Monthly spending reports should be generated to be able to identify where high costs are coming from and identify if unnecessary spending on resources is taking place. 
+Using Azure Cost Management to produce these detailed spending reports. Allows us to identify where and how budgets are budgets spent. 
+
+5. Scaling Resources during peak times: 
+Description: the system should be able to automatically allocate and deallocate resources based on demand. During peak hours, more resources should be allocated and then deallocated when they are not needed anymore. 
+Azure Autoscaling allows for dynamic scaling of resources based on demand and ensures that you only pay for the resources you use. 
+
+
 ### System maintenance and support
 
 <!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
