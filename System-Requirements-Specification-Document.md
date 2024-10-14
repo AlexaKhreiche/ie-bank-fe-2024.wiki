@@ -414,6 +414,32 @@ Description: After 30 minutes of inactivity, the session ends, the user is logge
 Input: No input for 30 minutes.  
 Output: User is logged out of the account and the session-timeout message is displayed.
 
+# Requirements Traceability Matrix (RTM)
+
+| ID  | Requirement Description                                          | Test Cases | Status  |
+| --- | ---------------------------------------------------------------- | ---------- | ------- |
+| 1   | Users must be able to create a bank account.                     | TC001      | Tested  |
+| 2   | Users are able to delete their accounts from the system.         | TC002      | Tested  |
+| 3   | Existing users are able to log into their accounts in the system.| TC003      | Pending |
+| 4   | The system must allow users to log out of their session.         | TC004      | Pending |
+| 5   | The system allows users to change their password or username.    | TC005      | Pending |
+| 6   | The system notifies users when necessary with important info.    | TC006      | Pending |
+| 7   | The system requires two-factor authentication for logins and transfers.| TC007  | Pending |
+| 8   | Users are able to deposit money into their bank accounts.        | TC008      | Pending |
+| 9   | Users are able to transfer money to other users' accounts.       | TC009      | Pending |
+| 10  | Users are able to withdraw money from their bank accounts.       | TC010      | Pending |
+| 11  | Users can set a maximum transaction limit per day.               | TC011      | Pending |
+| 12  | Users can see their transaction history.                         | TC012      | Pending |
+| 13  | Users can request money from another user in the banking system. | TC013      | Pending |
+| 14  | Users can create a savings account.                              | TC014      | Pending |
+| 15  | Users can view all information about their account.              | TC015      | Pending |
+| 16  | Users can edit their account details.                            | TC016      | Tested  |
+| 17  | Users can export or download their transaction history as a PDF. | TC017      | Pending |
+| 18  | Users can set up automatic payments for recurring bills.         | TC018      | Pending |
+| 19  | Users can temporarily lock or unlock their bank card.            | TC019      | Pending |
+| 20  | After 30 minutes of inactivity, the session will end, and the user will be logged out.| TC020 | Pending |
+
+
 
 ## Non-functional requirements
 
