@@ -652,7 +652,7 @@ Reference links:
 
 -->
 
-| Use Case Name  | Create a User Account |
+| Use Case 1  | Create a User Account |
 |----------------|-----------------------|
 | **Summary**    | In order for a user to be able to utilize the system and its functions, a new user must create an account. |
 | **Basic Flow** | 1. The user selects ‘Manage Accounts’ from the home page. <br> 2. The system redirects the user to the Account Management page. <br> 3. The user selects ‘Create Account’. <br> 4. The system requests a Name, Currency & Country. <br> 5. The user enters their name, currency, and country. <br> 6. The system checks that all fields have been entered with user data. <br> 7. The system assigns the user a unique account number/ID. <br> 8. The system displays the user's Account Name, Number, Balance, Currency, Country, Status, and Actions (Edit/Delete), as well as an “Account Created Successfully!” message. |
@@ -661,7 +661,7 @@ Reference links:
 | **Preconditions** | The user must have an internet connection. |
 | **Postconditions** | The user can now edit or delete their account details if they wish to. |
 
-![IMG_01CAC67630CE-1](https://github.com/user-attachments/assets/b959af4e-5bdb-4a1f-a8c0-b9f354b61983)
+![IMG_6AADFCF7BE1C-1](https://github.com/user-attachments/assets/d285ff2d-7240-4253-9968-94c00905ee51)
 
 
 
