@@ -298,130 +298,131 @@ Elements needed for each stage:
 - Describe the outputs required: such as report formats, plotting, etc. 
 - Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
 -->
-1. **Create Account**  
-   **Description**: Users must be able to create a bank account.  
-   **Input**: Users must manually enter their data (full name, country, form of ID).  
-   **Validation**: Ensure all entered details are valid.  
-   **Output**: The user's bank account is created and a notification of verification is displayed on the screen.  
-   **Processing Requirements**:  
-   **Error handling**: Error messages are displayed for invalid inputs.
+# 1 - Create Account
+**Description:** Users must be able to create a bank account.  
+**Input:** Users must manually enter their data (full name, country, form of ID).  
+**Validation:** Ensure all entered details are valid.  
+**Output:** The user's bank account is created, and a notification of verification is displayed on the screen.  
+**Processing Requirements:**  
+- **Error handling:** Error messages are displayed for invalid inputs.
 
-2. **Delete Account**  
-   **Description**: Users are able to delete their accounts from the system.  
-   **Input**: The user selects "delete".  
-   **Validation**: Ensure the account has been removed from data stores.  
-   **Output**: A confirmation message and removal of the account from the system.
+# 2 - Delete Account
+**Description:** Users are able to delete their accounts from the system.  
+**Input:** The user selects “delete”.  
+**Validation:** Ensure the account has been removed from data stores.  
+**Output:** A confirmation message and removal of the account from the system.
 
-3. **Login**  
-   **Description**: Existing users are able to log into their accounts in the system.  
-   **Input**: User’s username and password.  
-   **Validation**: Ensure the user has entered the correct credentials.  
-   **Output**: The home page of the user account has user details.  
-   **Processing Requirements**:  
-   **Error handling**: Error messages are displayed for incorrect/unknown credentials.
+# 3 - Login
+**Description:** Existing users are able to log into their accounts in the system.  
+**Input:** User’s username and password.  
+**Validation:** Ensure the user has entered the correct credentials.  
+**Output:** The home page of the user account has user details.  
+**Processing Requirements:**  
+- **Error handling:** Error messages are displayed for incorrect/unknown credentials.
 
-4. **User Logout from Session**  
-   **Description**: The system must allow users to log out of their session.  
-   **Input**: User presses logout button.  
-   **Output**: The user is logged out, and the session is terminated.  
-   **Processing Requirements**:  
-   **Sequence of operations**: Terminate the session and redirect to the general homepage.
+# 4 - User Logout from Session
+**Description:** The system must allow users to log out of their session.  
+**Input:** User pressing the logout button.  
+**Output:** The user is logged out, and the session is terminated.  
+**Processing Requirements:**  
+- **The sequence of operations:** Terminate the session and redirect to the general homepage.
 
-5. **Change Username/Password**  
-   **Description**: The system allows users to change their password or username.  
-   **Input**: Manually entered data by the user (email, new password/username).  
-   **Validation**: Ensure the email exists, that the user has a valid account, and password/username meets requirements.  
-   **Output**: Confirmation message of the change.  
-   **Processing Requirements**:  
-   **Validity checks**: Ensure the email is valid and the new password is strong. For the username, ensure it is not the same as the previous and/or doesn’t match someone else’s username.  
-   **Error handling**: Error message for invalid email or weak password/unavailable username.
+# 5 - Change Username/Password
+**Description:** The system allows users to change their password or username.  
+**Input:** Manually entered data by user - (email, new password/username).  
+**Validation:** Ensure the email exists, that the user has a valid account, and password/username meets requirements.  
+**Output:** Confirmation message of the change.  
+**Processing Requirements:**  
+- **Validity checks:** Ensure the email is valid and the new password is strong - for the username, ensure that it is not the same as the previous and/or doesn’t match someone else’s username.  
+- **Error handling:** Error message for invalid email or weak password/unavailable username.
 
-6. **Notifications**  
-   **Description**: The system notifies users when necessary with important information (e.g., recent transactions, recent deposits).  
-   **Output**: Email notification.  
-   **Processing Requirements**:  
-   Notifications are triggered based on specific predefined events.
+# 6 - Notifications
+**Description:** The system notifies users when necessary with important information (e.g., recent transactions, recent deposits).  
+**Output:** Email notification.  
+**Processing Requirements:**  
+- Notifications are triggered based on specific predefined events.
 
-7. **Two-Factor Authentication**  
-   **Description**: The system requires two-factor authentication for account login and transferring money.  
-   **Input**: Verification code entered by the user.  
-   **Validation**: Ensure the code entered by the user is valid.  
-   **Output**: User is allowed to proceed with the action.
+# 7 - Two-Factor Authentication
+**Description:** The system requires two-factor authentication for account login and transferring money.  
+**Input:** Verification code entered by the user.  
+**Validation:** Ensure the code entered by the user is valid.  
+**Output:** The user is allowed to proceed with the action.
 
-8. **Deposit into Account**  
-   **Description**: Users are able to deposit money into their bank accounts.  
-   **Input**: The user enters the amount to be deposited.  
-   **Validation**: Ensure the amount is more than zero.  
-   **Output**: Account balance is updated and a confirmation notification is sent to the user via email.  
-   **Processing Requirements**:  
-   **Error handling**: Display error message for invalid amounts.
+# 8 - Deposit into Account
+**Description:** Users are able to deposit money into their bank accounts.  
+**Input:** The user enters the amount to be deposited.  
+**Validation:** Ensure the amount is more than zero.  
+**Output:** Account balance is updated, and a confirmation notification is sent to the user via email.  
+**Processing Requirements:**  
+- **Error handling:** Display an error message for invalid amounts.
 
-9. **Transfer Money**  
-   **Description**: Users are able to transfer money to other users' accounts.  
-   **Input**: Amount of money to transfer and recipient’s details.  
-   **Validation**: Ensure the user has the exact or more than the amount being transferred and that the recipient is a valid user.  
-   **Output**: Updated balances for both accounts and confirmation message.  
-   **Processing Requirements**:  
-   Ensure the recipient account exists and the sender has sufficient funds.  
-   **Error handling**: Display error message for insufficient funds or invalid recipient.
+# 9 - Transfer Money
+**Description:** Users are able to transfer money to other users' accounts.  
+**Input:** Amount of money to transfer and recipient's details.  
+**Validation:** Ensure the user has the exact or more than the amount being transferred and that the recipient is a valid user.  
+**Output:** Updated balances for both accounts and a confirmation message.  
+**Processing Requirements:**  
+- Ensure the recipient account exists and that the sender has sufficient funds.  
+- **Error handling:** Display an error message for insufficient funds or an invalid recipient.
 
-10. **Withdraw from Account**  
-    **Description**: Users are able to withdraw money from their bank accounts.  
-    **Input**: The user enters the amount to withdraw.  
-    **Validation**: Ensure the amount requested to be withdrawn is available in the account and is more than zero.  
-    **Output**: Updated account balance after deduction and a confirmation message is sent via email.  
-    **Processing Requirements**:  
-    **Error handling**: Error message displayed for insufficient funds.
+# 10 - Withdraw from Account
+**Description:** Users are able to withdraw money from their bank accounts.  
+**Input:** The user enters the amount to withdraw.  
+**Validation:** Ensure the amount requested to be withdrawn is available in the account and is more than zero.  
+**Output:** Updated account balance after deduction and a confirmation message is sent via email.  
+**Processing Requirements:**  
+- **Error handling:** Error message displayed for insufficient funds.
 
-11. **Add a Limit on Max Transactions per Day**  
-    **Description**: The system must allow users to set a maximum transaction limit per day.  
-    **Input**: Maximum amount entered by the user.  
-    **Validation**: Ensure the limit is greater than zero.
+# 11 - Add a Limit on Max Transactions per Day
+**Description:** The system must allow users to set a maximum transaction limit per day.  
+**Input:** Maximum amount entered by the user.  
+**Validation:** Ensure the limit is greater than zero.
 
-12. **See Transaction History**  
-    **Description**: The system allows users to see their transaction history with the date of the transfer, the amount, and a description.  
-    **Input**: "See transaction history" button pressed by the user.  
-    **Output**: A list of the user's transactions ordered by the latest transaction-first transaction made.
+# 12 - See Transaction History
+**Description:** The system allows users to see their transaction history with the date of the transfer, the amount, and a description.  
+**Input:** ‘See transaction history’ button pressed by the user.  
+**Output:** A list of the user’s transactions ordered by the latest transaction-first transaction made.
 
-13. **Request Money from Another Account**  
-    **Description**: Users are able to request money from another user in the same banking system.  
-    **Input**: User selects the amount and the account from which they are requesting money.  
-    **Output**: The recipient receives a request notification, and the transaction is done once the recipient approves the request.
+# 13 - Request Money from Another Account
+**Description:** Users are able to request money from another user in the same banking system.  
+**Input:** User selects the amount and the account from which they are requesting money.  
+**Output:** The recipient receives a request notification, and the transaction is done once the recipient approves the request.
 
-14. **Create a Savings Account**  
-    **Description**: The system allows users to create a savings account, separate from main accounts.  
-    **Input**: User selects the option to create a savings account.  
-    **Output**: A new savings account is created and displayed in the user’s list of accounts.
+# 14 - Create a Savings Account
+**Description:** The system allows users to create a savings account, separate from the main accounts.  
+**Input:** User selects the option to create a savings account.  
+**Output:** A new savings account is created and displayed in the user’s list of accounts.
 
-15. **View Account Details**  
-    **Description**: Users should be able to view all the information about their account, including the account number, their current balance, interest rates, and recent activity.  
-    **Input**: User selects an account to view.  
-    **Output**: The system displays the full account details, including transaction history.
+# 15 - View Account Details
+**Description:** Users should be able to view all the information about their account, including the account number, their current balance, interest rates, and recent activity.  
+**Input:** User selects an account to view.  
+**Output:** The system displays the full account details, including transaction history.
 
-16. **Setting Notifications**  
-    **Description**: users are able to configure notifications for specific activities.  
-    **Input**: The user selects the types of notifications they wish to receive other than automatic notifications provided by the system.
-    **Output**: The system sends notifications as per the user’s preferences when the events occur.
+# 16 - Edit Account Details
+**Description:** The system allows users to edit their account details, including their country, name, and currency details.  
+**Input:** The user inputs the changes in the fields they want changed by selecting the "Edit" button.  
+**Output:** The system updates the user's profile with the new country, name, and currency preferences.
 
-17. **Export/Download Transaction History**  
-    **Description**: Users must be able to export or download their transaction history list as a PDF.  
-    **Input**: User selects an account and a date range and chooses the transaction history document.  
-    **Output**: System generates a downloadable file of the transaction history.
+# 17 - Export/Download Transaction History
+**Description:** Users must be able to export or download their transaction history list as a PDF.  
+**Input:** User selects an account and a date range and chooses for the transaction history document.  
+**Output:** The system generates a downloadable file of the transaction history.
 
-18. **Set Up Automatic Payments**  
-    **Description**: Users should be able to set up automatic payments for recurring bills such as monthly rent or utilities.  
-    **Input**: User selects an account, sets the recipient, amount, and schedule for automatic payments.  
-    **Output**: The system schedules and processes the payments on the set dates, and the user is notified after the completion of the automatic payment.
+# 18 - Set Up Automatic Payments
+**Description:** Users should be able to set up automatic payments for recurring bills such as monthly rent or utilities.  
+**Input:** User selects an account, sets the recipient, amount, and schedule for automatic payments.  
+**Output:** The system schedules and processes the payments on the set dates, and the user is notified after the completion of the automatic payment.
 
-19. **Lock/Unlock Card**  
-    **Description**: Users should be able to temporarily lock or unlock their bank card.  
-    **Input**: The user selects the card to lock/unlock.  
-    **Output**: The card is locked, preventing any further transactions, and the user is notified. Unlocking the card allows users to make transactions.
+# 19 - Lock/Unlock Card
+**Description:** Users should be able to temporarily lock or unlock their bank card.  
+**Input:** The user selects the card to lock/unlock.  
+**Output:** The card is locked, preventing any further transactions, and the user is notified. Unlocking the card allows users to make transactions.
 
-20. **Session Timeout**  
-    **Description**: After 30 minutes of no activity from the user, the session will end, the user is logged out, and the message "session timeout" is displayed.  
-    **Input**: No input for 30 minutes.  
-    **Output**: User logged out of account and session-timeout message.
+# 20 - Session Time-out
+**Description:** After 30 minutes of no activity from the user, the session will end, the user is logged out, and the message “session timeout” is displayed.  
+**Input:** No input for 30 minutes.  
+**Output:** User is logged out of the account, and the session-timeout message is displayed.
+
 
 
 ## Non-functional requirements
