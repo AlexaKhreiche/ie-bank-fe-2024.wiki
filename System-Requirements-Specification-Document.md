@@ -443,28 +443,28 @@ Output: User is logged out of the account and the session-timeout message is dis
 
 # Requirements Traceability Matrix (RTM)
 
-| ID  | Requirement Description                                          | Test Cases | Status  |
-| --- | ---------------------------------------------------------------- | ---------- | ------- |
-| 1   | Users must be able to create a bank account.                     | TC001      | Tested  |
-| 2   | Users are able to delete their accounts from the system.         | TC002      | Tested  |
-| 3   | Existing users are able to log into their accounts in the system.| TC003      | Pending |
-| 4   | The system must allow users to log out of their session.         | TC004      | Pending |
-| 5   | The system allows users to change their password or username.    | TC005      | Pending |
-| 6   | The system notifies users when necessary with important info.    | TC006      | Pending |
-| 7   | The system requires two-factor authentication for logins and transfers.| TC007  | Pending |
-| 8   | Users are able to deposit money into their bank accounts.        | TC008      | Pending |
-| 9   | Users are able to transfer money to other users' accounts.       | TC009      | Pending |
-| 10  | Users are able to withdraw money from their bank accounts.       | TC010      | Pending |
-| 11  | Users can set a maximum transaction limit per day.               | TC011      | Pending |
-| 12  | Users can see their transaction history.                         | TC012      | Pending |
-| 13  | Users can request money from another user in the banking system. | TC013      | Pending |
-| 14  | Users can create a savings account.                              | TC014      | Pending |
-| 15  | Users can view all information about their account.              | TC015      | Pending |
-| 16  | Users can edit their account details.                            | TC016      | Tested  |
-| 17  | Users can export or download their transaction history as a PDF. | TC017      | Pending |
-| 18  | Users can set up automatic payments for recurring bills.         | TC018      | Pending |
-| 19  | Users can temporarily lock or unlock their bank card.            | TC019      | Pending |
-| 20  | After 30 minutes of inactivity, the session will end, and the user will be logged out.| TC020 | Pending |
+| **Requirement ID** | **Description** | **Input** | **Validation** | **Processing** | **Output** | **Engineering Algorithms/Business Rules** |
+|--------------------|-----------------|-----------|----------------|----------------|------------|------------------------------------------|
+| FR1 | Create Account | Name, Country, Currency (manual entry) | Ensure that all fields are filled correctly (non-empty) | Error handling for invalid data. Account creation logic | User account is created, and confirmation is displayed | Account creation algorithm generates a unique account number; business rules include ensuring user is above the minimum age (18+) and each currency must be from a pre-approved list |
+| FR2 | Delete Account | User selects "Delete" | Validate account existence and removal | Remove account from database | Confirmation of account deletion | Deletion requires verification, and business rules include preventing deletion if there are unresolved transactions |
+| FR3 | Login | Username, Password | Ensure credentials are valid | Validate user credentials against stored data, handle failed attempts | User logged in or error message for invalid credentials | Algorithm includes hashing passwords with encryption (e.g., SHA-256); 3 failed attempts trigger account lock |
+| FR4 | User Logout from Session | Logout button press | No validation required | Terminate session and redirect to homepage | User logged out, redirected to general page | Session handling algorithm clears session data and cookies, ensuring no active tokens remain after logout |
+| FR5 | Change Username/Password | Email, new username/password | Ensure valid account, email exists, and password is strong | Error handling for invalid email or password strength | Confirmation message of updated credentials | Password change follows security rules like password length (min 8 characters), must contain alphanumeric symbols, and username cannot be reused |
+| FR6 | Notifications | No input (triggered by system events) | No validation required | Trigger based on system events like deposits, withdrawals, etc. | Email notification sent to the user | Notification system uses business rules to trigger based on event types and user preferences (email/SMS alerts) |
+| FR7 | Two-Factor Authentication | Verification code entered by user | Ensure correct verification code | Verify user’s code for login or money transfers | User proceeds with login or transfer | Business rules require two-factor codes to expire after 5 minutes, and only two attempts are allowed before the code is invalidated |
+| FR8 | Deposit into Account | Deposit amount (manual entry) | Ensure amount is greater than zero | Validate amount and update balance | Updated balance and email confirmation sent to user | Deposit algorithm ensures transaction log is updated and generates receipt confirmation; deposits greater than $10,000 trigger a fraud check per compliance rules |
+| FR9 | Transfer Money | Amount, recipient details | Ensure sufficient balance and valid recipient | Validate recipient’s existence and sender's balance | Updated balances for sender and recipient, confirmation sent | Transfer algorithm verifies sender’s balance, ensures recipient exists, and records transaction history in both accounts; transfers above a threshold (e.g., $5,000) may require manager approval |
+| FR10 | Withdraw from Account | Withdrawal amount (manual entry) | Ensure sufficient funds and amount is greater than zero | Validate balance and process withdrawal | Updated account balance, email confirmation | Withdrawal algorithm updates account balance in real-time and records transaction; withdrawals over the daily limit trigger alerts |
+| FR11 | Add a Limit on Max Transactions per Day | Maximum limit amount (manual entry) | Ensure amount is greater than zero | Validate limit and apply for user account | Maximum limit is set, confirmation displayed | Rule engine restricts user from performing transactions that exceed daily limits, and logs rejected transactions for auditing |
+| FR12 | See Transaction History | No input (user clicks to view) | No validation required | Query transaction history from the database | Display user's transaction history, ordered by date | Transaction history query fetches records based on time period and account type; maximum transaction history retrieval is limited to 12 months unless extended |
+| FR13 | Request Money from Another Account | Amount, requesting user details | Ensure valid account and sufficient funds | Process request and notify the user | Request sent to recipient, transaction processed upon approval | Request algorithm ensures recipient consent before transaction, and pending requests are stored until accepted or rejected by the recipient |
+| FR14 | Create a Savings Account | User selects "Create Savings Account" | No validation required | System creates new savings account | New savings account is displayed in the user's accounts list | Savings account creation follows rules like minimum deposit requirement and interest rate configuration based on account type |
+| FR15 | View Account Details | User selects an account | No validation required | Fetch account details from the database | Display full account details to the user | Account detail retrieval includes fetching current balance, interest rate, and last transaction date, ensuring data is up to date in real time |
+| FR16 | Edit Account Details | User inputs changes (country, name, currency) | Ensure fields are valid and non-empty | Update user profile and account details | Confirmation of updated account details | Editing requires verification via email or SMS for sensitive fields (name, currency); changes are logged for compliance |
+| FR17 | Export/Download Transaction History | User selects account, date range | Validate date range selection | Fetch and export transaction history to PDF | PDF generated and downloaded by the user | Export function compresses data into a PDF, ensuring formatting consistency; business rule restricts export to transactions up to 24 months old unless an admin override is applied |
+| FR18 | Set Up Automatic Payments | Account, recipient details, amount, schedule | Ensure valid recipient and schedule | Schedule recurring payments based on user input | Payments processed, notification sent after each | Scheduler sets up recurring transactions, ensuring sufficient balance before each payment, with a reminder sent 1 day before each transaction |
+| FR19 | Lock/Unlock Card | User selects the card | No validation required | Process lock/unlock request in the system | Card status updated, notification sent | Lock/unlock function immediately prevents or enables transactions using the card; business rules apply for fraud detection, alerting the user if suspicious activity is found |
+| FR20 | Session Timeout | No input (triggered by inactivity) | No validation required | End session after 30 minutes of inactivity | User is logged out of the account and the session-timeout message is displayed | Session timeout algorithm triggers automatically after 30 minutes of inactivity, with alerts logged in the system for security compliance |
 
 
 
