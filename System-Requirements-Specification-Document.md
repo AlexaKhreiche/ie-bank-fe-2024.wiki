@@ -707,3 +707,27 @@ Context Diagram (level 0 DFD):
 - Testing Approach: A general overview of the plan for testing the entire system is given here. Included are how each major group of software features will be tested, major testing activities, techniques, and testing tools to be used.
 - Tests to be Performed: This describe a detailed explanation of the tests that have been developed for the system, including links to each of the tests and to the test results.
 -->
+
+Testing Approach and Tests to be Performed: 
+- The testing techniques are used to ensure that the web Application works as expected and does not have any major issues. These tests focus on the backend, frontend, integration, and deployment:
+
+1. Unit Testing (Backend):
+- Purpose: unit testing is used to validate that the individual units or modules of code such as the API endpoints are performing as expected in isolation from the rest of the code.
+- Example: each RESTful API method is tested for user management (ex: account creation and account deletion)
+- Tools: Pytest for testing the FlaskAPI endpoints 
+
+2. Functional Testing (Backend):
+- Purpose: the functional tests are used to ensure that the entire process works end-to-end in the backend. 
+- Example: testing account creation by inputting user data and ensuring that the data is being stored in the database. 
+- Tools: Postman for testing the API endpoints.
+
+3. Integration Testing (Frontend and Backend):
+- Purpose: integration testing is used to ensure that the integration between the front end (Vue.js) and the back end (Flask API) works correctly. 
+- Example: testing user interactions with the front end and ensuring that the data transfers to the backend with no issues and that the responses are displayed correctly to the user. 
+
+4. Deployment testing (development environment):
+- Purpose: deployment testing is used to ensure that the application can be successfully deployed to an environment without problems or errors. 
+- Tools: GitHub Actions for automating deployments and ensuring the application is deployed successfully to the development and UAT environments. 
+
+5. User Acceptance Testing (UAT):
+- Purpose: The UAT is used to simulate real-world deployment to production scenarios so that we can validate that the system meets the business requirements, receive feedback from stakeholders, and add another layer of reassurance that no problems will be faced when trying to deploy to production. 
