@@ -521,7 +521,7 @@ Reference links:
 - Description: In case of any crash, the system must be able to recover the database to any instance in the past week to minimize data loss. 
 - Enable PITR for PostgreSQL with automated backups.
 
-2, Automated Backups:
+2. Automated Backups:
 - Description: Daily automated backups must be enabled for the database. 
 - Backups must be stored in a secure location and available for use at the point of failure.  
 
@@ -533,7 +533,7 @@ Reference links:
 - Description: The system must have automatic immediate alerts when a crash happens so that it can be attended to as quickly as possible.  
 - real-time alerts using Azure Monitor or Application Insights to receive notifications of any problems in the system in real-time. 
 
-5, Data Integrity Verification:
+5. Data Integrity Verification:
 - Description: After any recovery that takes place due to problems, the system must ensure that the integrity of the recovered data is maintained to prevent any data corruption.
 - Automated integrity checks after recovery to verify that the restored database is accurate and consistent. 
 
