@@ -591,6 +591,27 @@ Reference links:
 
 -->
 
+1. Regular Updates:
+- Description: the system must be constantly up to date with new technologies integrated to support functionality, ease of use, system features, security measures, and more to enhance user experience. 
+- Using Azure's automatic patching will help ensure that the critical systems are updated regularly without having to do it manually.
+
+2. Customer Feedback-Loop:
+- Description: a customer feedback loop should be used to maintain customer loyalty and support and enhance system quality by implementing requested features and improvements. 
+
+3. Monthly system performance reports:
+- Description: The system should generate monthly reports indicating frequently seen issues, vulnerabilities, or bizarre activity seen during that month.
+- This allows for regular issues to be addressed and prevention strategies to be implemented to ensure vulnerabilities do not cause problems in the future. 
+- Using tools such as Azure Monitor or AWS CloudWatch allows us to gather the system performance data needed so vulnerabilities and weaknesses can be identified and prevention strategies can be applied.
+
+4. Using Version Control
+- Description: All changes made to the software must be documented and version-controlled in case of a crash or incorrect implementation of something, it can be traced and viewed to fix the error-causing changes. 
+- Using version control such as Git - Git takes ‘screenshots’ of the code at each stage of development. These snapshots allow us to have history logs of the code in case any change causes some time of error that can be reversed or fixed. 
+
+5. Database Maintenance 
+Description: The databases must be regularly maintained and checked to ensure that it is working properly and is optimized to ensure performance doesn't worsen over time.
+Regular database maintenance such as clearing unused data is crucial to ensure fast and reliable access to the database. Tools like Azure SQL Database Advisor can be used to maintain the database and the chance of downtime. 
+
+
 ## Software modelling
 
 ### Use Case and Sequential model
