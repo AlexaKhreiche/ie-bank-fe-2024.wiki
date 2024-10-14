@@ -245,8 +245,8 @@ The release strategy is designed to ensure a smooth deployment of the code and i
   - The new features and required changes will be integrated/developed in a branch separate from the main and every time new changes are made locally, they are committed and pushed to the branch in GitHub. 
   - Code is then merged into the development branch when the feature developments are complete and the tests are passed.
 
-**- Stage 2: Deploy/testing in the cloud environment:**
-- Once the code is committed to the branch, it will automatically be deployed to the cloud environment using Actions on GitHub.
+**- Stage 2: Deploying to development environment:**
+- Once the code is committed to the branch, it will automatically be deployed to the development environment using Actions on GitHub.
 - In this stage, any issues identified are fixed and resolved before moving on to deploying on to the UAT environment. 
 
 **- Stage 3: Deploying to UAT:**
