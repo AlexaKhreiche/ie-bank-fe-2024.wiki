@@ -399,9 +399,9 @@ Elements needed for each stage:
     **Output**: The system displays the full account details, including transaction history.
 
 16. **Setting Notifications**  
-    **Description**: The system must allow users to configure notifications for specific account activities (e.g., low balance, large transactions, incoming money requests).  
-    **Input**: User selects the types of notifications they wish to receive and provides contact details (email, SMS).  
-    **Output**: The system sends notifications as per the user’s preferences when relevant account events occur.
+    **Description**: users are able to configure notifications for specific activities.  
+    **Input**: The user selects the types of notifications they wish to receive other than automatic notifications provided by the system.
+    **Output**: The system sends notifications as per the user’s preferences when the events occur.
 
 17. **Export/Download Transaction History**  
     **Description**: Users must be able to export or download their transaction history list as a PDF.  
