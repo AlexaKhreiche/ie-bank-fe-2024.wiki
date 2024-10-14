@@ -16,7 +16,7 @@ The key features and capabilities required by the updated web application includ
  4. Deployment of GitHub flows as a branch-based workflow strategy. 
  5. Use of Azure Insights to enable monitoring of the application 
  6. Deployment of the Acceptance Testing (UAT) environment to test the application before its release to production.
- 7. Branch Protection Rules configuration.
+ 7. Branch Protection Rules configuration to meet GitHub flow branching strategy by using - "require a pull request before merging"
 <!-- What is the software project intended to accomplish (objectives)
 -->
 The objectives of the update include: 
