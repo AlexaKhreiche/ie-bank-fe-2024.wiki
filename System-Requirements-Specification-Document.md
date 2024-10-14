@@ -301,7 +301,7 @@ Elements needed for each stage:
 
 **1 - Create Account**  
 Description: Users must be able to create a bank account.  
-Input: Users must manually enter their data (full name, country, form of ID).  
+Input: Users must manually enter their data (full name, country, currency.  
 Validation: Ensure all entered details are valid.  
 Output: The user's bank account is created, and a notification of verification is displayed on the screen.  
 Processing Requirements: Error handling for invalid inputs.
